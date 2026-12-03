@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onb_welcome_title">Добро пожаловать в Breathe Forest</string>
+    <string name="onb_welcome_text">Каждый невыкуренный стик экономит деньги и растит твой пиксельный лес. Давай всё настроим, это займёт минуту.</string>
+    <string name="onb_name_label">Как тебя зовут?</string>
+    <string name="onb_next">Далее</string>
+    <string name="onb_back">Назад</string>
+
+    <string name="onb_habit_title">Твоя привычка</string>
+    <string name="onb_habit_text">По этим данным считается экономия. Цены можно будет обновить: изменения действуют с этого момента, а не задним числом.</string>
+    <string name="onb_sticks_per_day">Стиков в день</string>
+    <string name="onb_pack_price">Цена одной пачки</string>
+    <string name="onb_sticks_per_pack">Стиков в пачке</string>
+    <string name="onb_currency">Валюта</string>
+    <string name="onb_currency_note">Валюту потом можно сменить только через полный сброс.</string>
+
+    <string name="onb_forest_title">Твой лес</string>
+    <string name="onb_sticks_per_tree">Новое дерево вырастает за каждые %d невыкуренных стиков</string>
+    <string name="onb_sticks_per_tree_note">Поменять это потом можно только через полный сброс.</string>
+    <string name="onb_quit_time">С какого момента ты не куришь?</string>
+    <string name="onb_quit_future">Это время ещё не наступило. Выбери момент в прошлом.</string>
+    <string name="onb_pick_date">Изменить дату</string>
+    <string name="onb_pick_time">Изменить время</string>
+    <string name="onb_notifications_text">Сейчас Android спросит про уведомления. Они приходят только когда ты достигаешь вехи по экономии, например 50 €. Больше ничего.</string>
+    <string name="onb_start">Начать</string>
+
+    <string name="err_int_range">Введи целое число от %1$d до %2$d</string>
+    <string name="err_price">Введи цену, например 9,50</string>
+
+    <string name="home_greeting">Привет, %s!</string>
+
+    <string name="tab_home">Главная</string>
+    <string name="tab_forest">Лес</string>
+    <string name="tab_history">История</string>
+    <string name="tab_settings">Настройки</string>
+    <string name="coming_soon">Появится на следующем этапе</string>
+
+    <string name="home_saved">Сэкономлено</string>
+    <string name="home_total">За все попытки: %s</string>
+    <string name="home_smoke_free">Без курения</string>
+    <string name="home_timer">%1$d дн. %2$d ч. %3$d мин. %4$d сек.</string>
+    <string name="home_sticks_avoided">Не выкурено</string>
+    <string name="home_attempt">Попытка</string>
+    <string name="home_attempt_number">№%d</string>
+
+    <string name="home_to_tree">До дерева</string>
+    <plurals name="sticks_count">
+        <item quantity="one">%d стик</item>
+        <item quantity="few">%d стика</item>
+        <item quantity="many">%d стиков</item>
+        <item quantity="other">%d стика</item>
+    </plurals>
+
+    <string name="home_soft_count">Мягких срывов в этой попытке: %d</string>
+    <string name="btn_soft">Покурил немного</string>
+    <string name="btn_full">Сорвался, начать заново</string>
+
+    <string name="soft_title">Покурил немного</string>
+    <string name="soft_intro">Бывает. Таймер не сбрасывается, просто стоимость вычтется из экономии.</string>
+    <string name="soft_count">Сколько стиков</string>
+    <string name="soft_when">Когда</string>
+    <string name="soft_now">Сейчас</string>
+    <string name="soft_today">Сегодня раньше</string>
+    <string name="soft_yesterday">Вчера</string>
+    <string name="soft_time_invalid">Выбери время в пределах последних 24 часов и после начала попытки.</string>
+    <string name="soft_source">Откуда</string>
+    <string name="source_bummed">Стрельнул у кого-то</string>
+    <string name="source_own">Из своих запасов</string>
+    <string name="source_pack">Купил пачку</string>
+    <string name="soft_packs">Сколько пачек куплено</string>
+    <string name="soft_reason">Почему (необязательно)</string>
+    <string name="reason_stress">Стресс</string>
+    <string name="reason_social">Компания</string>
+    <string name="reason_alcohol">Алкоголь</string>
+    <string name="reason_boredom">Скука</string>
+    <string name="reason_other">Другое</string>
+    <string name="soft_note">Заметка (необязательно)</string>
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+
+    <string name="full_title">Начать заново?</string>
+    <string name="full_text">Текущая попытка закончится сейчас, новая начнётся с нуля. Выращенные деревья останутся в лесу, но завянут. Это нормально: каждая попытка чему-то учит.</string>
+    <string name="full_confirm">Начать заново</string>
+
+    <string name="proposal_title">Может, начать заново?</string>
+    <string name="proposal_text">За последние 7 дней: куплено %1$s, выкурено %2$s. Похоже, это уже не случайность. Может, честнее начать попытку заново?</string>
+    <string name="proposal_keep">Нет, продолжаю</string>
+    <plurals name="packs_count">
+        <item quantity="one">%d пачка</item>
+        <item quantity="few">%d пачки</item>
+        <item quantity="many">%d пачек</item>
+        <item quantity="other">%d пачки</item>
+    </plurals>
+
+    <string name="dur_days_hours">%1$d д %2$d ч</string>
+    <string name="dur_hours_minutes">%1$d ч %2$d мин</string>
+    <string name="species_spruce">Ель</string>
+    <string name="species_oak">Дуб</string>
+    <string name="species_birch">Берёза</string>
+    <string name="species_pine">Сосна</string>
+    <string name="species_maple">Клён</string>
+    <string name="state_healthy">Здоровое</string>
+    <string name="state_sick">Болеет</string>
+    <string name="state_withered">Засохло</string>
+    <string name="home_sick">%1$s болеет, выздоровеет через %2$s</string>
+
+    <string name="forest_title">Мой лес</string>
+    <string name="forest_total">Деревьев</string>
+    <string name="forest_healthy">Здоровых</string>
+    <string name="forest_sick">Болеют</string>
+    <string name="forest_withered">Засохли</string>
+    <string name="forest_first">Первое дерево вырастет через %s.</string>
+    <string name="forest_penalty">Следующее дерево вырастет больным.</string>
+    <string name="tree_grown">Выросло: %s</string>
+    <string name="tree_attempt">Попытка: №%d</string>
+    <string name="tree_state">Состояние: %s</string>
+    <string name="tree_recovers">Выздоровеет через %s</string>
+    <string name="close">Закрыть</string>
+
+    <string name="tab_compare">Сравнения</string>
+    <string name="eq_title">На что хватит</string>
+    <string name="eq_subtitle">Экономия этой попытки в понятных вещах.</string>
+    <string name="eq_empty">Товаров пока нет. Добавь то, что хочется купить: банку Nutella, билет в кино.</string>
+    <string name="eq_all_hidden">Все товары скрыты. Включи их в «Мои эквиваленты».</string>
+    <string name="eq_all_time">За все попытки: %s</string>
+    <string name="eq_manage">Мои эквиваленты</string>
+    <string name="eq_add">Добавить товар</string>
+    <string name="eq_show">Показывать в сравнениях</string>
+    <string name="eq_name">Название</string>
+    <string name="eq_name_hint">например, Банка Nutella 1 кг</string>
+    <string name="eq_price_for">Цена за 1 %s</string>
+    <string name="eq_price_note">Новая цена действует с этого момента; уже накопленное считается по старой.</string>
+    <string name="eq_delete_title">Удалить «%s»?</string>
+    <string name="eq_delete_text">Товар исчезнет отовсюду, включая историю.</string>
+    <string name="type_piece">Штучный</string>
+    <string name="type_kg">Весовой (кг)</string>
+    <string name="type_l">Объёмный (л)</string>
+    <string name="unit_piece">шт.</string>
+    <string name="unit_kg">кг</string>
+    <string name="unit_l">л</string>
+    <string name="per_unit">%1$s / %2$s</string>
+    <string name="amount_kg">%s кг</string>
+    <string name="amount_l">%s л</string>
+    <plurals name="pieces_count">
+        <item quantity="one">%d шт.</item>
+        <item quantity="few">%d шт.</item>
+        <item quantity="many">%d шт.</item>
+        <item quantity="other">%d шт.</item>
+    </plurals>
+    <string name="back">Назад</string>
+    <string name="edit">Изменить</string>
+    <string name="delete">Удалить</string>
+
+    <string name="history_title">История</string>
+    <string name="history_total_saved">Всего сэкономлено</string>
+    <string name="history_total_sticks">Не выкурено стиков</string>
+    <string name="history_best">Лучшая попытка</string>
+    <string name="history_best_value">№%1$d · %2$s · %3$s</string>
+    <string name="history_trees">Деревья</string>
+    <string name="history_trees_value">здоровых %1$d · болеют %2$d · засохли %3$d</string>
+    <string name="history_reason">Самая частая причина</string>
+    <string name="history_attempt">Попытка №%d</string>
+    <string name="history_attempt_current">Попытка №%d (сейчас)</string>
+    <string name="history_range">%1$s — %2$s</string>
+    <string name="history_since">с %s</string>
+    <string name="history_duration">Длительность</string>
+    <string name="history_saved">Сэкономлено</string>
+    <string name="history_soft_count">Мягких срывов</string>
+    <string name="history_declined">Отклонённых предложений начать заново</string>
+    <string name="history_edit_start">Изменить начало (%s)</string>
+    <string name="history_edit_start_title">Начало попытки</string>
+    <string name="history_start_invalid">Начало не может быть в будущем, раньше конца предыдущей попытки или позже мягкого срыва этой попытки.</string>
+    <string name="history_show">Показать мягкие срывы</string>
+    <string name="history_hide">Скрыть</string>
+    <string name="relapse_delete_title">Удалить этот мягкий срыв?</string>
+    <string name="soft_edit_title">Исправить мягкий срыв</string>
+    <plurals name="editable_hours">
+        <item quantity="one">можно изменить ещё %d ч.</item>
+        <item quantity="few">можно изменить ещё %d ч.</item>
+        <item quantity="many">можно изменить ещё %d ч.</item>
+        <item quantity="other">можно изменить ещё %d ч.</item>
+    </plurals>
+
+    <string name="set_name">Имя</string>
+    <string name="set_habit">Цена и привычка</string>
+    <string name="set_habit_note">Изменения действуют с этого момента; прошлая экономия считается по старым значениям.</string>
+    <string name="set_theme">Тема</string>
+    <string name="set_language">Язык</string>
+    <string name="set_notifications">Уведомления о вехах</string>
+    <string name="set_reset">Сбросить всё</string>
+    <string name="reset_text">Удалятся все попытки, лес, товары и настройки. Отменить это нельзя.</string>
+    <string name="reset_type_word">Для подтверждения введи слово СБРОС.</string>
+    <string name="reset_confirm">Удалить всё</string>
+    <string name="theme_system">Авто (по времени суток)</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="lang_system">Системный</string>
+    <string name="lang_en">English</string>
+    <string name="lang_ru">Русский</string>
+
+    <string name="clock_back">Время на телефоне переведено назад. Считаем от последнего достоверного момента.</string>
+    <string name="clock_forward">Время на телефоне ушло вперёд больше чем на час. Если это ошибка, проверь настройки времени.</string>
+    <string name="ok">ОК</string>
+
+    <string name="notif_channel">Вехи экономии</string>
+    <string name="notif_title">%1$s, ты сэкономил %2$s! 🌲</string>
+    <string name="notif_equivalent">Это %1$s — %2$s</string>
+
+    <string name="widget_description">Экономия, дни без курения и растущее дерево</string>
+    <plurals name="widget_days">
+        <item quantity="one">%d день</item>
+        <item quantity="few">%d дня</item>
+        <item quantity="many">%d дней</item>
+        <item quantity="other">%d дня</item>
+    </plurals>
+
+    <string name="export_title">Экспорт данных</string>
+    <string name="import_title">Импорт данных</string>
+    <string name="export_done">Сохранено. Храни файл в надёжном месте.</string>
+    <string name="export_failed">Не удалось сохранить файл.</string>
+    <string name="import_invalid">Файл повреждён или изменён вручную, импортировать его нельзя.</string>
+    <string name="import_summary">Копия от %1$s: попыток %2$d, мягких срывов %3$d, товаров %4$d.</string>
+    <string name="import_replace">Все текущие данные будут заменены.</string>
+    <string name="import_confirm">Заменить</string>
+    <string name="import_done">Данные импортированы.</string>
+</resources>
