@@ -41,6 +41,7 @@ private val DayForest = lightColorScheme(
     surfaceVariant = Color(0xFFEDE3C8),
     onSurfaceVariant = Color(0xFF5A5340),
     outline = Color(0xFF8C7A5B),
+    outlineVariant = Color(0xFFD9CDB0),
     error = Color(0xFFA8553A),
 )
 
@@ -59,6 +60,7 @@ private val NightForest = darkColorScheme(
     surfaceVariant = Color(0xFF2A3550),
     onSurfaceVariant = Color(0xFFB8B4A4),
     outline = Color(0xFF5A6785),
+    outlineVariant = Color(0xFF3A4566),
     error = Color(0xFFD9967A),
 )
 

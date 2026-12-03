@@ -32,6 +32,7 @@ import com.uladzislau.breatheforest.ui.components.ForestButton
 import com.uladzislau.breatheforest.ui.components.ForestCard
 import com.uladzislau.breatheforest.ui.rememberNow
 import com.uladzislau.breatheforest.ui.theme.BigNumber
+import java.text.DecimalFormat
 import java.text.NumberFormat
 import java.util.Locale
 
@@ -52,8 +53,18 @@ fun formatAmount(value: Double, unit: EquivalentUnit, locale: Locale): String {
     return amountText(LocalContext.current.resources, value, unit, locale)
 }
 
-private fun decimals(value: Double, locale: Locale): String =
-    NumberFormat.getNumberInstance(locale).apply { minimumFractionDigits = 1; maximumFractionDigits = 2 }.format(value)
+/** Uses the money's separators, so "€0.08" and "0.01 kg" on one screen never disagree. */
+internal fun decimals(value: Double, locale: Locale): String {
+    val money = (NumberFormat.getCurrencyInstance(locale) as? DecimalFormat)?.decimalFormatSymbols
+    return NumberFormat.getNumberInstance(locale).apply {
+        minimumFractionDigits = 1
+        maximumFractionDigits = 2
+        if (this is DecimalFormat && money != null) decimalFormatSymbols = decimalFormatSymbols.apply {
+            decimalSeparator = money.monetaryDecimalSeparator
+            groupingSeparator = money.monetaryGroupingSeparator
+        }
+    }.format(value)
+}
 
 /** The "Comparisons" tab: savings of this attempt and of all time, in the user's own items. */
 @Composable

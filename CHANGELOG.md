@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+- Weights and volumes in Comparisons now use the same decimal separator as the money on screen.
+- Outlined buttons use the app's palette instead of the default Material colour.
+
 ## [1.0.0] - 2026-12-03
 
 ### Added
