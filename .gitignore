@@ -1,0 +1,31 @@
+# Build output
+build/
+.gradle/
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+bin/
+*.apk
+*.aab
+
+# Local machine config (SDK path, backup key)
+local.properties
+
+# IDEs: keep only the shared code style
+.idea/*
+!.idea/codeStyles/
+*.iml
+.vscode/
+
+# Signing: keys and passwords never go into git
+*.jks
+*.keystore
+keystore.properties
+
+# Third-party reference photos: no rights to publish them
+design/refs/
+designe/refs/
+
+# Early HTML prototype, not part of the app
+index.html
