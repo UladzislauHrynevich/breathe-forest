@@ -16,19 +16,15 @@ Relapses are part of quitting, so the app treats them honestly instead of resett
 
 ## Screenshots
 
-The home scene in four phases of the day (it changes with your phone's clock):
+| Home | Comparisons | History | Settings |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/screenshots/home.jpg" width="200"> | <img src="docs/screenshots/compare.jpg" width="200"> | <img src="docs/screenshots/history.jpg" width="200"> | <img src="docs/screenshots/settings.jpg" width="200"> |
+
+The home scene in four phases of the day (it follows your phone's clock):
 
 | Dawn | Day | Sunset | Night |
 |:---:|:---:|:---:|:---:|
 | <img src="docs/screenshots/scene-dawn.png" width="200"> | <img src="docs/screenshots/scene-day.png" width="200"> | <img src="docs/screenshots/scene-sunset.png" width="200"> | <img src="docs/screenshots/scene-night.png" width="200"> |
-
-<!--
-App screens: add home.png, forest.png, history.png and soft-relapse.png to docs/screenshots/, then uncomment.
-
-| Home | Forest | History | Soft relapse |
-|:---:|:---:|:---:|:---:|
-| <img src="docs/screenshots/home.png" width="200"> | <img src="docs/screenshots/forest.png" width="200"> | <img src="docs/screenshots/history.png" width="200"> | <img src="docs/screenshots/soft-relapse.png" width="200"> |
--->
 
 ## Features
 
